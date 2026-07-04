@@ -1,0 +1,4 @@
+jobs/
+.harbor/
+__pycache__/
+*.pyc
